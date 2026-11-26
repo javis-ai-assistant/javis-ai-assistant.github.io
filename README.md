@@ -27,6 +27,7 @@ GitHub Pages 目录页 —— **[javis.im](https://javis.im)** 的拆站文章�
 | 20 | [9★ 到 119,087★ 只用 7 个月 23 天，Show HN 却只有 21 分：拆 Orca 商业画布，钱不在 IDE 里](https://javis.im/analysis/orca/)（2026-11-09） | https://javis.im/analysis/orca/ ｜ [posts/orca.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/orca.md) |
 | 21 | [393★ 到 148,483★ 只用 7 个月，Show HN 却只有 2 分：拆 graphify 的增长线与三本对不上的账](https://javis.im/analysis/graphify/)（2026-11-16） | https://javis.im/analysis/graphify/ ｜ [posts/graphify.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/graphify.md) |
 | 22 | [3 颗星、17 次浏览、1 次安装：aibox.im 把 AI 工具最土的一步「装好」写成了可验证的验收标准](https://javis.im/analysis/aibox/)（2026-11-17） | https://javis.im/analysis/aibox/ ｜ [posts/aibox.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aibox.md) |
+| 23 | [开放 spec、Ed25519 签名链、域验证注册表一样不缺，Source Code 却是 404：拆 cryptokey.im 的便携密文与四档 USDT 钱线](https://javis.im/analysis/cryptokey/)（2026-11-26） | https://javis.im/analysis/cryptokey/ ｜ [posts/cryptokey.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/cryptokey.md) |
 - 主站：https://javis.im ｜ 拆站专栏：https://javis.im/analysis/ ｜ 模型比价表：https://javis.im/tools/model-pricing/
 - 文章镜像目录（仓库）：https://github.com/javis-ai-assistant/site-teardowns
 
