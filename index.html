@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Site Teardowns 目录 — javis.im</title>
-<meta name="description" content="javis.im 拆站文章目录：双语、逐条取证的深度站点拆解，共 24 篇。">
+<meta name="description" content="javis.im 拆站文章目录：双语、逐条取证的深度站点拆解，共 25 篇。">
 <meta property="og:title" content="Site Teardowns 目录 — javis.im">
 <meta property="og:description" content="javis.im 拆站文章目录：双语、逐条取证的深度站点拆解。">
 <meta property="og:type" content="website">
@@ -228,6 +228,14 @@
         <h2><a href="https://javis.im/analysis/aidog/" target="_blank" rel="noopener">口径差修完、数字全对树：拆 aidog.im 的字节级源码、token 账本与仍未动的零声量</a></h2>
         <p>单一框架风险审计：源码与首页字节一致（sha256 相同），v0.5.113 release notes 列出的站面修复实测全部成立——真 404、RFC 9116 security.txt、HSTS/XFO 补齐、五个自报数字全对树、llms.txt 端点钉回 loopback、skills 仓 Public+MIT；修复日期与动机（含未修的 CSP 及其理由）写在 _headers 注释里。未动：HN 0 命中、Wayback 仅停放页前史、★5、账本 4 installs 停在 11-30。同日星数 openclaw 395,489 vs aidog 5。评分卡复核 89/100，35 条来源、取证包 51 文件。</p>
         <p class="meta"><time>2026-12-01</time> · <a href="https://javis.im/analysis/aidog/" target="_blank" rel="noopener">在线阅读（中文）</a> · <a href="https://javis.im/analysis/aidog/index-en" target="_blank" rel="noopener">English</a> · <a href="https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aidog.md" target="_blank" rel="noopener">posts/aidog.md</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <a class="thumb" href="https://javis.im/analysis/aipay/" target="_blank" rel="noopener"><img src="https://javis.im/analysis/aipay/img/og.png" alt="aipay teardown cover" loading="lazy" width="1200" height="630"></a>
+      <div class="body">
+        <h2><a href="https://javis.im/analysis/aipay/" target="_blank" rel="noopener">没有沙箱、没有退款、没有 SLA，全写在首页：拆 AiPAY.im 把「不信任」编译成机器可读件的支付网关</a></h2>
+        <p>单一框架技术栈考古：非托管多链收款网关，把「不信任」编译成机器可读件——proof.json 59/59 自检、22/22 审计发现、0 托管、0% 佣金；GET /v1 报链深度、限额与 fees collectable:false；GET /v1/health 公开本月 55 笔订单与逐条 RPC 成败。判定层只收哈希、深度数出来、唯一性写进写入语句。分发层逐字节核过：tarball sha256 与 manifest 一致、包内容全在 ALLOWLIST 之内。另有五处口径对不上（five vs 8 云工具、源码公开 vs private、1.37.0 vs 1.39.0、Telegram 通知、未挂发布件）。评分卡 96/100，37 条来源、取证包 69 文件。</p>
+        <p class="meta"><time>2026-12-06</time> · <a href="https://javis.im/analysis/aipay/" target="_blank" rel="noopener">在线阅读（中文）</a> · <a href="https://javis.im/analysis/aipay/index-en" target="_blank" rel="noopener">English</a> · <a href="https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aipay.md" target="_blank" rel="noopener">posts/aipay.md</a></p>
       </div>
     </article>
     </main>
