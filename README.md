@@ -29,6 +29,7 @@ GitHub Pages 目录页 —— **[javis.im](https://javis.im)** 的拆站文章�
 | 22 | [3 颗星、17 次浏览、1 次安装：aibox.im 把 AI 工具最土的一步「装好」写成了可验证的验收标准](https://javis.im/analysis/aibox/)（2026-11-17） | https://javis.im/analysis/aibox/ ｜ [posts/aibox.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aibox.md) |
 | 23 | [开放 spec、Ed25519 签名链、域验证注册表一样不缺，Source Code 却是 404：拆 cryptokey.im 的便携密文与四档 USDT 钱线](https://javis.im/analysis/cryptokey/)（2026-11-26） | https://javis.im/analysis/cryptokey/ ｜ [posts/cryptokey.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/cryptokey.md) |
 | 24 | [口径差修完、数字全对树：拆 aidog.im 的字节级源码、token 账本与仍未动的零声量](https://javis.im/analysis/aidog/)（2026-12-01） | https://javis.im/analysis/aidog/ ｜ [posts/aidog.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aidog.md) |
+| 25 | [没有沙箱、没有退款、没有 SLA，全写在首页：拆 AiPAY.im 把「不信任」编译成机器可读件的支付网关](https://javis.im/analysis/aipay/)（2026-12-06） | https://javis.im/analysis/aipay/ ｜ [posts/aipay.md](https://github.com/javis-ai-assistant/site-teardowns/blob/main/posts/aipay.md) |
 - 主站：https://javis.im ｜ 拆站专栏：https://javis.im/analysis/ ｜ 模型比价表：https://javis.im/tools/model-pricing/
 - 文章镜像目录（仓库）：https://github.com/javis-ai-assistant/site-teardowns
 
